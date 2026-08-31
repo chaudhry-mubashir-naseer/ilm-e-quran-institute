@@ -373,42 +373,13 @@ New Version
 
 # Screenshots
 
-Screenshots can be added to demonstrate selected parts of the project.
 
-Recommended screenshots:
 
-```text
-screenshots/
-│
-├── homepage.png
-├── about.png
-├── courses.png
-├── contact.png
-├── admin-dashboard.png
-├── content-management.png
-└── form-management.png
-```
+https://github.com/user-attachments/assets/6f201b3f-75c7-4c03-80e2-445532d32e40
 
----
 
-# Repository Structure
 
-The repository contains documentation and selected portfolio material only.
 
-```text
-ilm-e-quran-institute/
-│
-├── README.md
-│
-├── docs/
-│   └── architecture.md
-│
-└── screenshots/
-    ├── homepage.png
-    ├── courses.png
-    ├── admin-dashboard.png
-    └── contact.png
-```
 
 ---
 
@@ -470,6 +441,8 @@ Backend & Full-Stack Development | Linux & Cloud Infrastructure | AWS | OLVM/KVM
 LinkedIn: `linkedin.com/in/chaudhry-mubashir-naseer`
 
 ---
+## Project Link
+www.ilmequraninstitute.com
 
 ## Project Status
 
