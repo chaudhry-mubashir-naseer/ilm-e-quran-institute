@@ -22,7 +22,7 @@ While the frontend design, layout, content, and user experience have changed acr
 
 ## My Role
 
-**Founder & Full-Stack Developer**
+**Full-Stack Developer**
 
 I was responsible for the complete technical lifecycle of the website.
 
